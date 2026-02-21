@@ -1,0 +1,13 @@
+# Virtual Environment
+musicAI/
+venv/
+env/
+Lib/
+site-packages/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated files
+generated_music.mid
